@@ -1,36 +1,36 @@
-# Snake (Jeu du Serpent)
+# 🐍 Snake - Jeu du Serpent
 
-Implémentation classique du jeu **Snake** en JavaScript natif (Vanilla JS) utilisant l'API **HTML5 Canvas**.
+Jeu classique du **Snake** développé en JavaScript natif (Vanilla JS) et **HTML5 Canvas**.
 
-## Aperçu et fonctionnalités
+## ✨ Fonctionnalités
 
-- **Rendu graphique via HTML5 Canvas** : grille de 30 × 20 cases (900 × 600 px) générée dynamiquement en JavaScript.
-- **Mécaniques de jeu complètes** :
-  - Déplacement fluide du serpent à intervalle régulier (100 ms).
-  - Apparition aléatoire des pommes avec vérification anti-chevauchement sur le corps du serpent.
-  - Croissance du serpent et incrémentation du score en temps réel affiché en filigrane.
-  - Détection des collisions avec les bordures du terrain et avec le propre corps du serpent.
-- **Rejouabilité immédiate** : écran *Game Over* avec redémarrage instantané via la touche `Espace`.
+- **Déplacement sur grille** : terrain de 900 × 600 px découpé en cases de 30 px.
+- **Croissance et score** : chaque pomme mangée allonge le serpent et incrémente le score affiché en arrière-plan.
+- **Placement intelligent** : les nouvelles pommes ne peuvent jamais apparaître sur le corps du serpent.
+- **Détection de collisions** : fin de partie automatique en cas de choc contre un mur ou contre soi-même.
+- **Relance rapide** : redémarrage instantané de la partie via la touche `Espace`.
 
-## Commandes
+## 🕹️ Commandes
 
 | Touche | Action |
 | :--- | :--- |
-| `⬆️` `⬇️` `⬅️` `➡️` | Diriger le serpent (demi-tour direct bloqué) |
-| `Espace` | Relancer une nouvelle partie |
+| `⬆️` `⬇️` `⬅️` `➡️` | Changer la direction du serpent |
+| `Espace` | Relancer une partie |
 
-## Structure du projet
+## 🗂️ Structure du projet
 
-```text
+```
 snake/
 ├── index.html
 ├── script.js
 └── README.md
 ```
 
-## Lancer le jeu en local
+## 🚀 Lancer le jeu
 
-Aucune installation ni dépendance requise :
+- **En local** : ouvrer simplement `index.html` dans le navigateur web
 
-1. Cloner ou télécharger ce dépôt.
-2. Ouvrir le fichier `index.html` dans votre navigateur web
+## 🛠️ Technologies utilisées
+
+- **HTML5** (`<canvas>`)
+- **JavaScript** (constructeurs `Snake` et `Apple`, gestion des événements clavier)
