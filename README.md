@@ -32,5 +32,5 @@ snake/
 
 ## 🛠️ Technologies utilisées
 
-- **HTML5** (`<canvas>`)
-- **JavaScript** (constructeurs `Snake` et `Apple`, gestion des événements clavier)
+- **HTML5**
+- **JavaScript**
