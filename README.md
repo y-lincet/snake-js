@@ -21,7 +21,7 @@ Implémentation classique du jeu **Snake** en JavaScript natif (Vanilla JS) util
 
 ## Structure du projet
 
-```
+```text
 snake/
 ├── index.html
 ├── script.js
